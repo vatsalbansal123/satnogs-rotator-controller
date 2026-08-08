@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP PCA9540BDP,118
+D Encoders, Decoders, Multiplexers & Demultiplexers I2C MUX 2CH
+K
+F https://www.mouser.ee/datasheet/2/302/PCA9540B-1127423.pdf
+$ENDCMP
+#
+#End Doc Library
