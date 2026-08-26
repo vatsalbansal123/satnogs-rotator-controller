@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "footprints") (type "KiCad") (uri "${KIPRJMOD}/TC74A0-5-0VAT/KiCADv6/footprints.pretty") (options "") (descr ""))
+	(lib (name "SN65HVD485EDR") (type "KiCad") (uri "${KIPRJMOD}/SN65HVD485EDR") (options "") (descr ""))
+	(lib (name "PCA9540BDP") (type "KiCad") (uri "${KIPRJMOD}/PCA9540BDP/PCA9540BDP,118/KiCad") (options "") (descr ""))
+)

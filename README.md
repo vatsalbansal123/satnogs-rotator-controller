@@ -23,6 +23,12 @@ The controller is built around an **Arduino Nano (ATmega328P)** and provides:
 ### High-level architecture
 ![High-level architecture](docs/architecture.png)
 
+### PCB Renders
+
+| Front | Back |
+|---|---|
+| ![PCB front](docs/pcb-front.png) | ![PCB back](docs/pcb-back.png) |
+
 ## Main Components
 
 | Function | Component |
